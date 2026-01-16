@@ -71,7 +71,7 @@ const startTimer = (): void => {
             levelLost.value = true
             isWinScreen.value = false
             showOverlay.value = true
-            overlayButtonText.value = 'Start Over'
+            overlayButtonText.value = 'Reset'
         }
     }, 1000)
 }
