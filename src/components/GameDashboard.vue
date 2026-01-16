@@ -21,7 +21,7 @@
 </template>
 
 <script lang="ts" setup>
-const props = defineProps<{
+defineProps<{
     level: number
     timeLeft: number
     paused: boolean
