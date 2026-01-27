@@ -138,6 +138,5 @@ onBeforeUnmount(() => {
 <style lang="scss" scoped>
 .az-game {
     position: relative;
-    margin: 32px 0;
 }
 </style>
